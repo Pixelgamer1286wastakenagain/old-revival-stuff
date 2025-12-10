@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="pWpiqN6nZkXnpJzvcOPk9UlA0DDDTw95lXrEPc6B">
+
+    <!-- Title -->
+            <title>Dashboard - Pizzafy</title>
+    
+<!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="Dashboard%20-%20Pizzafy-Dateien/css2.css" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="Dashboard%20-%20Pizzafy-Dateien/site.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://sitetest6.coolblox.net/public/images/favicon.png">
+</head>
+
+<body class="m-0 p-0 bg-white dark:bg-gray-900">
+<nav class="bg-white border-gray-200 px-1 dark:bg-gray-900">
+    <div class="container flex flex-wrap justify-between items-center mx-auto">
+        <a href="https://sitetest6.coolblox.net/dashboard" class="flex items-center">
+            <img src="Dashboard%20-%20Pizzafy-Dateien/pizzafy_logo.png" class="mr-3 pl-32.5 h-6 sm:h-9" alt="Flowbite Logo">
+        </a>
+        <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 ml-3 text-sm text-gray-500 rounded-lg md:hidden focus:ring-gray-200 dark:text-gray-400" aria-controls="navbar-default" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6 hover:text-white" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+            </svg>
+        </button>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+            <ul class="flex flex-col p-4 mt-4 bg-gray-50 rounded-lg border mb-3 mx-3 lg:mx-0 lg:mb-0 border-gray-100 md:flex-row md:space-x-8 md:mt-0 md:text-sm md:font-medium md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+                                <li class="mb-2 lg:mb-0">
+                                        <a href="https://sitetest6.coolblox.net/dashboard" class="block w-full v-center py-2 pr-4 pl-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-700 md:p-0 dark:text-white" aria-current="page">
+                        Home
+                    </a>
+                                    </li>
+                <li class="mb-2 lg:mb-0">
+                                        <a href="https://sitetest6.coolblox.net/games" class="block w-full v-center py-2 pr-4 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                        Games
+                    </a>
+                                    </li>
+                <li class="mb-2 lg:mb-0">
+                                        <a href="https://sitetest6.coolblox.net/shop" class="block w-full v-center py-2 pr-4 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                        Shop
+                    </a>
+                                    </li>
+                <li class="mb-2 lg:mb-0">
+                    <div class="rounded nav-hover cursor-pointer hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">
+                        <a class="v-center pl-3 md:p-0">
+                            <i class="pizza"></i>
+                        </a>
+                        <a class="block v-center py-2 pr-4 text-gray-700 rounded md:p-0 dark:text-gray-400">100</a>
+                    </div>
+                </li>
+                <li>
+                    <div class="v-center w-full">
+                        <button data-popover-target="popover-user-profile" class="flex justify-between items-center py-2 pr-4 pl-3 w-full font-medium text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 md:w-auto dark:text-gray-400 dark:hover:text-white dark:focus:text-white dark:border-gray-700 dark:hover:bg-gray-700 md:dark:hover:bg-transparent">Pixelgamrrrr <svg class="ml-1 w-5 h-5" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div data-popover="" id="popover-user-profile" role="tooltip" class="inline-block transition absolute z-30 w-64 text-sm font-light text-gray-500 bg-white rounded-lg border border-gray-200 shadow-lg transition-opacity duration-300 dark:text-gray-400 dark:bg-gray-800 dark:border-gray-600 opacity-0 invisible" style="position: absolute; inset: 0px auto auto 0px; margin: 0px; transform: translate(860px, 48px);" data-popper-placement="bottom">
+                        <div class="p-3">
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="#">
+                                    <img class="w-10 h-10 rounded-full border border-gray-200 avatar-img dark:border-gray-600" src="Dashboard%20-%20Pizzafy-Dateien/Png_003.png" alt="Pixelgamrrrr">
+                                </a>
+                                <div>
+                                    <button type="button" class="text-white user-settings bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-xs px-3 py-1.5 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">Settings</button>
+                                </div>
+                            </div>
+                            <p class="text-base font-semibold leading-none text-gray-900 dark:text-white">
+                                <a href="https://sitetest6.coolblox.net/user?id=5">Pixelgamrrrr</a>
+                            </p>
+                            <p class="mb-4 text-sm font-light">Hi, I am new to Pizzafy!</p>
+                            <ul class="flex text-sm font-light">
+                                <li class="mr-2">
+                                    <a href="#" class="hover:underline">
+                                        <span class="font-semibold text-gray-900 dark:text-white">54</span>
+                                        <span>Friends</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="hover:underline">
+                                        <span class="font-semibold text-gray-900 dark:text-white">2</span>
+                                        <span>Followers</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div data-popper-arrow="" style="position: absolute; left: 0px; transform: translate(124px);"></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<nav class="p-3 py-1.5 bg-gradient-to-br from-purple-800 white:from-gray-200 to-gray-500 shadow-lg">
+    <div class="container flex flex-wrap justify-between items-center mx-auto">
+        <button data-collapse-toggle="navbar-solid-bg" type="button" class="inline-flex justify-center items-center text-gray-400 rounded-lg md:hidden hover:text-gray-900 dark:text-gray-400 dark:hover:text-white" aria-controls="navbar-solid-bg" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path>
+            </svg>
+        </button>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-solid-bg">
+            <ul class="flex flex-col mt-4 pl-32.5 rounded-lg ml-0 lg:ml-4 second-nav md:flex-row md:space-x-8 md:mt-0 md:text-sm md:font-medium md:border-0 dark:border-gray-700">
+                <li class="mb-2 lg:mb-0">
+                    <a href="#" class="block w-full v-center py-2 pr-3 pl-3 text-white bg-blue-700 rounded md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-white dark:bg-blue-600 md:dark:bg-transparent" aria-current="page">Profile</a>
+                </li>
+                <li class="mb-2 lg:mb-0">
+                    <a href="#" class="block w-full v-center py-2 pr-3 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Character</a>
+                </li>
+                <li class="mb-2 lg:mb-0">
+                    <a href="#" class="block w-full v-center py-2 pr-3 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Trades</a>
+                </li>
+                <li class="mb-2 lg:mb-0">
+                    <a href="#" class="block w-full v-center py-2 pr-3 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Inbox</a>
+                </li>
+                <li class="mb-2 lg:mb-0">
+                    <a href="#" class="block w-full v-center py-2 pr-3 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Friends</a>
+                </li>
+                                <li>
+                    <a href="https://sitetest6.coolblox.net/logout" class="block w-full v-center py-2 pr-3 pl-3 text-gray-700 rounded hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-blue-700 md:p-0 dark:text-gray-400 md:dark:hover:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Logout</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="center body overflow-hidden">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-7 mt-3">
+        <div class="text-left" style="width: 98%;">
+            <p class="font-semibold leading-none text-gray-900 dark:text-white text-2xl ml-8 mt-14">
+                Hello, Pixelgamrrrr! <i class="obc builders-club"></i>
+            </p>
+            <button type="button" class="text-white shadow-lg play-games bg-gradient-to-br from-purple-800 white:from-gray-200 to-gray-300 ml-14 mt-4 font-medium rounded-lg text-sm px-3 py-1.5 text-center mr-2 mb-2">
+                play games &gt;
+            </button>
+        </div>
+        <div class="w-full mb-6 z-10 lg:mb-0 mt-4 mr-4">
+                            <img data-tooltip-target="message" data-tooltip-placement="left" class="center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png_002.png" width="200">
+                        <div id="message" role="tooltip" class="inline-block transition absolute z-10 py-1.5 px-3 text-sm font-medium text-white bg-gray-900 rounded-lg shadow-sm tooltip dark:bg-gray-700 opacity-0 invisible" style="position: absolute; inset: 0px 0px auto auto; margin: 0px; transform: translate(-598px, 199px);" data-popper-placement="left">
+                                    лайк чтобы жалко
+                                <div class="tooltip-arrow" data-popper-arrow="" style="position: absolute; top: 0px; transform: translate(0px, 12px);"></div>
+            </div>
+        </div>
+    </div>
+    <div class="block p-4 mx-4 lg:mx-4 mt-4">
+        <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Recommended games 🠓</h5>
+
+        <div class="lg:grid lg:grid-cols-6 lg:gap-7 mt-3">
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+            <div class="w-full game-item bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+                <a href="#">
+                    <img class="rounded-t-lg center-avatar" src="Dashboard%20-%20Pizzafy-Dateien/Png.png" alt="">
+                </a>
+                <div class="p-2">
+                    <a href="#" class="ml-2 text-base font-bold tracking-tight text-gray-900 dark:text-white">Best
+                        game</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="Dashboard%20-%20Pizzafy-Dateien/site.js"></script>
+<script src="Dashboard%20-%20Pizzafy-Dateien/datepicker.js"></script>
+
+
+</body></html>
